@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Bon de réduction">
+  <rect width="480" height="320" fill="#100f16"/>
+  <rect x="36" y="56" width="408" height="208" rx="20" fill="none" stroke="#ff5b49" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="240" y="150" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="66" font-weight="700" fill="#ffffff">-20 %</text>
+  <text x="240" y="190" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a78bfa">code SOLEIL20 · valable 30 jours</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Plan d'accès">
+  <rect width="480" height="320" fill="#eeebf8"/>
+  <g stroke="#d9d4ee" stroke-width="10" fill="none">
+    <path d="M0 90 H480"/><path d="M0 220 H480"/><path d="M120 0 V320"/><path d="M330 0 V320"/>
+  </g>
+  <path d="M0 260 C120 240 200 160 480 140" stroke="#783afb" stroke-width="8" fill="none" stroke-dasharray="16 12"/>
+  <circle cx="330" cy="150" r="18" fill="#ff5b49"/><circle cx="330" cy="150" r="7" fill="#ffffff"/>
+  <text x="30" y="46" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#100f16">12 rue des Lilas</text>
+</svg>
